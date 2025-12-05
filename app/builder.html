@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Your Panels - PanelCraft</title>
+    <meta name="description" content="Create your custom Twitch panels. Choose a template, customize, and download.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&family=Orbitron:wght@500;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/builder.css">
+</head>
+<body class="builder-page">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">P</span>
+                <span class="logo-text">PanelCraft</span>
+            </a>
+            <div class="nav-progress">
+                <div class="progress-step active" data-step="1">
+                    <span class="step-num">1</span>
+                    <span class="step-label">Template</span>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step" data-step="2">
+                    <span class="step-num">2</span>
+                    <span class="step-label">Customize</span>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step" data-step="3">
+                    <span class="step-num">3</span>
+                    <span class="step-label">Download</span>
+                </div>
+            </div>
+            <div class="nav-actions">
+                <button class="btn btn-secondary" id="btn-back" disabled>Back</button>
+                <button class="btn btn-primary" id="btn-next">Next Step</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="builder-main">
+        <!-- Step 1: Template Selection -->
+        <section class="builder-step active" id="step-template">
+            <div class="container">
+                <div class="step-header">
+                    <h1>Choose Your Template</h1>
+                    <p>Select a style that matches your stream's vibe</p>
+                </div>
+
+                <div class="templates-selection">
+                    <div class="template-option" data-template="minimal-dark">
+                        <div class="template-preview-large minimal-dark-bg">
+                            <div class="preview-panels">
+                                <div class="preview-panel">About Me</div>
+                                <div class="preview-panel">Schedule</div>
+                                <div class="preview-panel">Discord</div>
+                            </div>
+                        </div>
+                        <div class="template-meta">
+                            <h3>Minimal Dark</h3>
+                            <p>Clean black & white design</p>
+                        </div>
+                        <div class="template-select-indicator">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 12l3 3 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="template-option" data-template="neon-gaming">
+                        <div class="template-preview-large neon-gaming-bg">
+                            <div class="preview-panels">
+                                <div class="preview-panel">About Me</div>
+                                <div class="preview-panel">Schedule</div>
+                                <div class="preview-panel">Discord</div>
+                            </div>
+                        </div>
+                        <div class="template-meta">
+                            <h3>Neon Gaming</h3>
+                            <p>Purple & pink neon glow</p>
+                        </div>
+                        <div class="template-select-indicator">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 12l3 3 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="template-option" data-template="cyberpunk">
+                        <div class="template-preview-large cyberpunk-bg">
+                            <div class="preview-panels">
+                                <div class="preview-panel">About Me</div>
+                                <div class="preview-panel">Schedule</div>
+                                <div class="preview-panel">Discord</div>
+                            </div>
+                        </div>
+                        <div class="template-meta">
+                            <h3>Cyberpunk</h3>
+                            <p>Electric blue & red</p>
+                        </div>
+                        <div class="template-select-indicator">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 12l3 3 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="template-option" data-template="kawaii-cute">
+                        <div class="template-preview-large kawaii-cute-bg">
+                            <div class="preview-panels">
+                                <div class="preview-panel">About Me</div>
+                                <div class="preview-panel">Schedule</div>
+                                <div class="preview-panel">Discord</div>
+                            </div>
+                        </div>
+                        <div class="template-meta">
+                            <h3>Kawaii Cute</h3>
+                            <p>Pink & pastel vibes</p>
+                        </div>
+                        <div class="template-select-indicator">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 12l3 3 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="template-option" data-template="nature-green">
+                        <div class="template-preview-large nature-green-bg">
+                            <div class="preview-panels">
+                                <div class="preview-panel">About Me</div>
+                                <div class="preview-panel">Schedule</div>
+                                <div class="preview-panel">Discord</div>
+                            </div>
+                        </div>
+                        <div class="template-meta">
+                            <h3>Nature Green</h3>
+                            <p>Forest & organic tones</p>
+                        </div>
+                        <div class="template-select-indicator">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 12l3 3 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="template-option" data-template="retro-arcade">
+                        <div class="template-preview-large retro-arcade-bg">
+                            <div class="preview-panels">
+                                <div class="preview-panel">About Me</div>
+                                <div class="preview-panel">Schedule</div>
+                                <div class="preview-panel">Discord</div>
+                            </div>
+                        </div>
+                        <div class="template-meta">
+                            <h3>Retro Arcade</h3>
+                            <p>8-bit pixel art style</p>
+                        </div>
+                        <div class="template-select-indicator">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 12l3 3 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="template-option" data-template="pro-clean">
+                        <div class="template-preview-large pro-clean-bg">
+                            <div class="preview-panels">
+                                <div class="preview-panel">About Me</div>
+                                <div class="preview-panel">Schedule</div>
+                                <div class="preview-panel">Discord</div>
+                            </div>
+                        </div>
+                        <div class="template-meta">
+                            <h3>Pro Clean</h3>
+                            <p>Corporate blue style</p>
+                        </div>
+                        <div class="template-select-indicator">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 12l3 3 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="template-option" data-template="fire-red">
+                        <div class="template-preview-large fire-red-bg">
+                            <div class="preview-panels">
+                                <div class="preview-panel">About Me</div>
+                                <div class="preview-panel">Schedule</div>
+                                <div class="preview-panel">Discord</div>
+                            </div>
+                        </div>
+                        <div class="template-meta">
+                            <h3>Fire Red</h3>
+                            <p>Hot red & orange flames</p>
+                        </div>
+                        <div class="template-select-indicator">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 12l3 3 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="template-option" data-template="ocean-blue">
+                        <div class="template-preview-large ocean-blue-bg">
+                            <div class="preview-panels">
+                                <div class="preview-panel">About Me</div>
+                                <div class="preview-panel">Schedule</div>
+                                <div class="preview-panel">Discord</div>
+                            </div>
+                        </div>
+                        <div class="template-meta">
+                            <h3>Ocean Blue</h3>
+                            <p>Cool blue gradient</p>
+                        </div>
+                        <div class="template-select-indicator">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 12l3 3 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="template-option" data-template="purple-galaxy">
+                        <div class="template-preview-large purple-galaxy-bg">
+                            <div class="preview-panels">
+                                <div class="preview-panel">About Me</div>
+                                <div class="preview-panel">Schedule</div>
+                                <div class="preview-panel">Discord</div>
+                            </div>
+                        </div>
+                        <div class="template-meta">
+                            <h3>Purple Galaxy</h3>
+                            <p>Space & cosmic vibes</p>
+                        </div>
+                        <div class="template-select-indicator">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 12l3 3 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 2: Customization -->
+        <section class="builder-step" id="step-customize">
+            <div class="container">
+                <div class="customize-layout">
+                    <!-- Sidebar: Panel List & Options -->
+                    <aside class="customize-sidebar">
+                        <div class="sidebar-section">
+                            <h3>Your Panels</h3>
+                            <div class="panels-list" id="panels-list">
+                                <!-- Panels will be added dynamically -->
+                            </div>
+                            <button class="btn btn-secondary btn-full" id="btn-add-panel">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                                Add Panel
+                            </button>
+                        </div>
+
+                        <div class="sidebar-section">
+                            <h3>Global Settings</h3>
+                            <div class="form-group">
+                                <label>Primary Color</label>
+                                <div class="color-input-wrapper">
+                                    <input type="color" id="color-primary" value="#8B5CF6">
+                                    <span class="color-value">#8B5CF6</span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Secondary Color</label>
+                                <div class="color-input-wrapper">
+                                    <input type="color" id="color-secondary" value="#EC4899">
+                                    <span class="color-value">#EC4899</span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Font Style</label>
+                                <select id="font-style">
+                                    <option value="inter">Inter (Modern)</option>
+                                    <option value="space-grotesk">Space Grotesk (Bold)</option>
+                                    <option value="orbitron">Orbitron (Gaming)</option>
+                                    <option value="press-start">Press Start (Retro)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </aside>
+
+                    <!-- Main: Editor -->
+                    <div class="customize-main">
+                        <div class="editor-header">
+                            <h2 id="editor-panel-title">Select a panel to edit</h2>
+                            <button class="btn-icon" id="btn-delete-panel" title="Delete panel" disabled>
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <path d="M3 5h14M8 5V3h4v2M5 5v12a2 2 0 002 2h6a2 2 0 002-2V5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <div class="editor-content" id="editor-content">
+                            <div class="editor-placeholder">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                    <rect x="8" y="12" width="32" height="24" rx="4" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M8 20h32" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                                <p>Select a panel from the sidebar to start editing</p>
+                            </div>
+
+                            <div class="editor-form" style="display: none;">
+                                <div class="form-group">
+                                    <label for="panel-type">Panel Type</label>
+                                    <select id="panel-type">
+                                        <option value="about">About Me</option>
+                                        <option value="schedule">Schedule</option>
+                                        <option value="discord">Discord</option>
+                                        <option value="donate">Donate / Support</option>
+                                        <option value="social">Social Media</option>
+                                        <option value="rules">Rules</option>
+                                        <option value="commands">Commands</option>
+                                        <option value="specs">PC Specs</option>
+                                        <option value="contact">Contact</option>
+                                        <option value="custom">Custom</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="panel-title">Title <span class="char-count"><span id="title-count">0</span>/20</span></label>
+                                    <input type="text" id="panel-title" maxlength="20" placeholder="Enter title...">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="panel-text">Content <span class="char-count"><span id="text-count">0</span>/200</span></label>
+                                    <textarea id="panel-text" maxlength="200" rows="4" placeholder="Enter content..."></textarea>
+                                </div>
+
+                                <div class="form-group">
+                                    <label>Icon</label>
+                                    <div class="icon-selector" id="icon-selector">
+                                        <button class="icon-option active" data-icon="none" title="No icon">
+                                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                                <path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                            </svg>
+                                        </button>
+                                        <button class="icon-option" data-icon="user" title="User">
+                                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                                <circle cx="10" cy="6" r="4" stroke="currentColor" stroke-width="2"/>
+                                                <path d="M3 18c0-3.87 3.13-7 7-7s7 3.13 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                            </svg>
+                                        </button>
+                                        <button class="icon-option" data-icon="calendar" title="Calendar">
+                                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                                <rect x="2" y="4" width="16" height="14" rx="2" stroke="currentColor" stroke-width="2"/>
+                                                <path d="M2 8h16M6 2v4M14 2v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                            </svg>
+                                        </button>
+                                        <button class="icon-option" data-icon="discord" title="Discord">
+                                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                                <path d="M16.5 4.5c-1.5-1-3-1.5-5-1.5s-3.5.5-5 1.5c-2 2-2 8-2 8s2 3 5 3.5l1-2s-1 0-2-.5c.5-.5 2-1 3-1s2.5.5 3 1c-1 .5-2 .5-2 .5l1 2c3-.5 5-3.5 5-3.5s0-6-2-8z" stroke="currentColor" stroke-width="1.5"/>
+                                                <circle cx="7.5" cy="10" r="1.5" fill="currentColor"/>
+                                                <circle cx="12.5" cy="10" r="1.5" fill="currentColor"/>
+                                            </svg>
+                                        </button>
+                                        <button class="icon-option" data-icon="heart" title="Heart">
+                                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                                <path d="M10 17l-1-1c-4-4-6-6-6-8.5C3 4.5 5 3 7.5 3c1.5 0 2.5 1 2.5 1s1-1 2.5-1C15 3 17 4.5 17 7.5c0 2.5-2 4.5-6 8.5l-1 1z" stroke="currentColor" stroke-width="2"/>
+                                            </svg>
+                                        </button>
+                                        <button class="icon-option" data-icon="star" title="Star">
+                                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                                <path d="M10 2l2.5 5 5.5.8-4 3.9 1 5.5L10 14.5 4.5 17.2l1-5.5-4-3.9 5.5-.8L10 2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                                            </svg>
+                                        </button>
+                                        <button class="icon-option" data-icon="gamepad" title="Gamepad">
+                                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                                <rect x="2" y="5" width="16" height="10" rx="3" stroke="currentColor" stroke-width="2"/>
+                                                <circle cx="6" cy="10" r="1" fill="currentColor"/>
+                                                <circle cx="14" cy="10" r="1" fill="currentColor"/>
+                                                <path d="M9 8v4M7 10h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                            </svg>
+                                        </button>
+                                        <button class="icon-option" data-icon="link" title="Link">
+                                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                                <path d="M8 12l4-4M6.5 9.5L5 11a3 3 0 004.24 4.24L10.5 14M9.5 6L11 4.76A3 3 0 0115.24 9L13.5 10.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Preview Panel -->
+                    <aside class="customize-preview">
+                        <h3>Live Preview</h3>
+                        <div class="preview-container" id="preview-container">
+                            <!-- Canvas previews will be rendered here -->
+                        </div>
+                        <p class="preview-note">320 x 100px • Twitch-ready</p>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 3: Download -->
+        <section class="builder-step" id="step-download">
+            <div class="container">
+                <div class="download-content">
+                    <div class="download-preview">
+                        <h2>Your Panels Are Ready!</h2>
+                        <div class="final-preview" id="final-preview">
+                            <!-- Final preview will be shown here -->
+                        </div>
+                    </div>
+
+                    <div class="download-summary">
+                        <div class="summary-card">
+                            <h3>Order Summary</h3>
+                            <div class="summary-item">
+                                <span>Panel Set (<span id="panel-count">0</span> panels)</span>
+                                <span>$7.00</span>
+                            </div>
+                            <div class="summary-template">
+                                <span>Template:</span>
+                                <span id="summary-template">-</span>
+                            </div>
+                            <div class="summary-divider"></div>
+                            <div class="summary-total">
+                                <span>Total</span>
+                                <span class="total-price">$7.00</span>
+                            </div>
+
+                            <button class="btn btn-primary btn-large btn-full" id="btn-checkout">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <rect x="2" y="4" width="16" height="12" rx="2" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M2 8h16" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                                Pay $7 & Download
+                            </button>
+
+                            <div class="payment-info">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <rect x="2" y="3" width="12" height="10" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                                    <path d="M5 7h6M5 9h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                </svg>
+                                <span>Secure payment via Stripe</span>
+                            </div>
+
+                            <div class="demo-mode" id="demo-mode">
+                                <p>Demo Mode: Click to download for free</p>
+                                <button class="btn btn-secondary btn-full" id="btn-demo-download">
+                                    Download (Demo)
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Hidden Canvas for Generation -->
+    <canvas id="generation-canvas" width="320" height="100" style="display: none;"></canvas>
+
+    <!-- Add Panel Modal -->
+    <div class="modal" id="modal-add-panel">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Add New Panel</h3>
+                <button class="modal-close" aria-label="Close">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p>Choose a panel type:</p>
+                <div class="panel-types-grid">
+                    <button class="panel-type-btn" data-type="about">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2"/>
+                            <path d="M4 20c0-4.42 3.58-8 8-8s8 3.58 8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <span>About Me</span>
+                    </button>
+                    <button class="panel-type-btn" data-type="schedule">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <rect x="3" y="5" width="18" height="16" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <span>Schedule</span>
+                    </button>
+                    <button class="panel-type-btn" data-type="discord">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M19 5.5c-1.5-1-3.5-1.5-6-1.5s-4.5.5-6 1.5C4 8 4 16 4 16s2.5 4 6 4.5l1.5-3s-1.5 0-2.5-.5c.5-.5 2.5-1.5 4-1.5s3.5 1 4 1.5c-1 .5-2.5.5-2.5.5l1.5 3c3.5-.5 6-4.5 6-4.5s0-8-2-10.5z" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="9" cy="12" r="1.5" fill="currentColor"/>
+                            <circle cx="15" cy="12" r="1.5" fill="currentColor"/>
+                        </svg>
+                        <span>Discord</span>
+                    </button>
+                    <button class="panel-type-btn" data-type="donate">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 21l-1.5-1.5C6 15.5 3 12.5 3 9c0-2.76 2.24-5 5-5 1.5 0 3 .75 4 2 1-1.25 2.5-2 4-2 2.76 0 5 2.24 5 5 0 3.5-3 6.5-7.5 10.5L12 21z" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        <span>Donate</span>
+                    </button>
+                    <button class="panel-type-btn" data-type="social">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M18 8a3 3 0 100-6 3 3 0 000 6zM6 15a3 3 0 100-6 3 3 0 000 6zM18 22a3 3 0 100-6 3 3 0 000 6z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        <span>Social</span>
+                    </button>
+                    <button class="panel-type-btn" data-type="rules">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2" stroke="currentColor" stroke-width="2"/>
+                            <rect x="9" y="3" width="6" height="4" rx="1" stroke="currentColor" stroke-width="2"/>
+                            <path d="M9 12h6M9 16h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <span>Rules</span>
+                    </button>
+                    <button class="panel-type-btn" data-type="commands">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M7 9l3 3-3 3M12 15h5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Commands</span>
+                    </button>
+                    <button class="panel-type-btn" data-type="specs">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <rect x="3" y="4" width="18" height="12" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M8 20h8M12 16v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <span>PC Specs</span>
+                    </button>
+                    <button class="panel-type-btn" data-type="contact">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <rect x="2" y="4" width="20" height="16" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M22 6l-10 7L2 6" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Contact</span>
+                    </button>
+                    <button class="panel-type-btn" data-type="custom">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <span>Custom</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="../js/templates.js"></script>
+    <script src="../js/canvas-generator.js"></script>
+    <script src="../js/builder.js"></script>
+</body>
+</html>
